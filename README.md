@@ -55,3 +55,7 @@ Les événements sont notés dans `basculer.log`, à côté du script.
 
 - Python 3, `psutil`, API Windows via `ctypes`
 - C# / .NET 10, pour le lanceur
+
+## Licence
+
+Distribué sous licence [MIT](LICENSE) : vous pouvez utiliser, copier, modifier et redistribuer ce code librement, à condition de conserver la mention de copyright et le texte de la licence. Le logiciel est fourni « tel quel », sans garantie.
