@@ -1,0 +1,7 @@
+app/
+launcher/bin/
+launcher/obj/
+.venv/
+__pycache__/
+*.pyc
+basculer.log
